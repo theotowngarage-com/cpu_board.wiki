@@ -18,7 +18,7 @@ EEPROM [AT28C64B-15PU](https://www.mouser.dk/datasheet/2/268/doc0270-1108115.pdf
 EEPROM [AT28C256-15PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf) - SMD [AT28BV256-20JU-T](https://www.digikey.dk/en/products/detail/microchip-technology/AT28BV256-20JU-T/6834173)
 AND - [74HC08](https://www.mouser.com/datasheet/2/308/74HC08.REV1-102589.pdf) - SMD [SN74LVC1G3208DCKR] & [MC10EL05DR2G]
 NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [SN74LS51NSR]
-NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf) - SMD [SN74LVC1G3208DCKR] & [MC10EL05DR2G] & [SN74LS51NSR]
+NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf) - SMD [MC10EL05DR2G] & [SN74LS51NSR]
 OR - 74HC28 - SMD [SN74LVC1G3208DCKR]
 NAND - 74HC00 - SMD [MC10EL05DR2G] & [SN74LS51NSR]
 Presettable Counter - [74HC191E](https://assets.nexperia.com/documents/data-sheet/74HC191.pdf) - [SMD Search](https://www.digikey.dk/en/products/filter/counters-dividers/731?s=N4IgjCBcoEwCwHYqgMZQGYEMA2BnApgDQgD2UA2iAMxgCcCAbAAwgC6xADgC5QgDKXAE4BLAHYBzEAF9idABy1kINJCx4ipCiBasZIALQBWJSrUFiZSJRhs9%2BuCYw5zmq%2BDAtichreL6f0MpQQgCuGpbWIMRUtno2bnAABABGwlyJKCQholz4gmzEAaDCACa8%2Bh4QnDyQIFEgXACeHPi8mLhoUlJAA) - [SN74HC193DR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC193DR/1570818)
