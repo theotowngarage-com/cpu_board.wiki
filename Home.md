@@ -10,17 +10,17 @@ D Flip Flop - [74AHCT273N](https://www.ti.com/lit/ds/symlink/cd74hc273.pdf?HQS=T
 Bus transceiver - [74HC245N](https://assets.nexperia.com/documents/data-sheet/74HC_HCT245.pdf) - [SMD search](https://www.digikey.dk/en/products/filter/logic/buffers-drivers-receivers-transceivers/704?s=N4IgjCBcoCwdIDGUBmBDANgZwKYBoQB7KAbRACYAGcgVgE4B2EAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBcjCYJkkdNnxFSIODRoAOSi3ZdIvASPFSKDAGxRQCpbgLFIZTQ0sgCFsAGYvMd%2BAs6SkorAjBAyjA6fypyLQYvPRBObj4hMUkwui1o%2BVRMe1UnEF1mMwBaGmskfOUHNXIWCTMrBEEAE25ysEj-FMN-DgBPNhxuNCxkZqA) - [74VHCV245FT](https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74VHCV245FT/5977737)
 D Latch - 74HC373 - [SMD search](https://www.digikey.dk/en/products/filter/logic/latches/708?s=N4IgjCBcoCwdIDGUBmBDANgZwKYBoQB7KAbRDgDYAGOEAXQIAcAXKEAZWYCcBLAOwDmIAL4EATDADsUUMkjps%2BIqRABmOJIoQGIFm069BI8ZplJUmXAWKQyAVjuTTBOxQCcYCiAKe3VKl7iVGIAHJKq9EyskBzc-EKi4G4hbmZyClbKtiBU9IkAtHZpForWKmJ5BPleCHLcAK5KNmQVBBF0BRG1UA1NKmC5HVUV3ZC9ZdlFHYk1oDwAJmz5AxBRbN4gzACejDhsaFjIwsJAA) - [SN74AHC573PWR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74AHC573PWR/276748)
 555 Timer - [TLC555CDR (SMD)](https://www.digikey.dk/en/products/detail/texas-instruments/TLC555CDR/276979)
-XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - 
+XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD (expensive) [74HC86D,653](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/74HC86D-653/763100)
 3 to 8 Line Decoder - [74HC138](https://www.ti.com/lit/ds/schs147i/schs147i.pdf?ts=1629877987762&ref_url=https%253A%252F%252Fwww.google.com%252F)
 Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf)
 OR - [74HCT32](https://www.ti.com/lit/ds/symlink/sn74hct32.pdf?ts=1630481289619&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [SN74LVC1G3208DCKR]
 EEPROM [AT28C64B-15PU](https://www.mouser.dk/datasheet/2/268/doc0270-1108115.pdf)
 EEPROM [AT28C256-15PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf) - SMD [AT28BV256-20JU-T](https://www.digikey.dk/en/products/detail/microchip-technology/AT28BV256-20JU-T/6834173)
 AND - [74HC08](https://www.mouser.com/datasheet/2/308/74HC08.REV1-102589.pdf) - SMD [SN74LVC1G3208DCKR] & [MC10EL05DR2G]
-NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [CD4019BNSR]
+NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [SN74LS51NSR]
 NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf)
 OR - 74HC28 - SMD [SN74LVC1G3208DCKR]
-NAND - 74HC00 - SMD [MC10EL05DR2G]
+NAND - 74HC00 - SMD [MC10EL05DR2G] & [SN74LS51NSR]
 Presettable Counter - [74HC191E](https://assets.nexperia.com/documents/data-sheet/74HC191.pdf) - [SMD Search](https://www.digikey.dk/en/products/filter/counters-dividers/731?s=N4IgjCBcoEwCwHYqgMZQGYEMA2BnApgDQgD2UA2iAMxgCcCAbAAwgC6xADgC5QgDKXAE4BLAHYBzEAF9idABy1kINJCx4ipCiBasZIALQBWJSrUFiZSJRhs9%2BuCYw5zmq%2BDAtichreL6f0MpQQgCuGpbWIMRUtno2bnAABABGwlyJKCQholz4gmzEAaDCACa8%2Bh4QnDyQIFEgXACeHPi8mLhoUlJAA) - [SN74HC193DR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC193DR/1570818)
 Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instruments/CD74HCT283M96/1507782)
 SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [IS62C256AL-45ULI-TR](https://www.digikey.dk/en/products/detail/issi-integrated-silicon-solution-inc/IS62C256AL-45ULI-TR/1557491)
@@ -28,3 +28,4 @@ SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6
 [CD4019BNSR]: https://www.digikey.dk/en/products/detail/texas-instruments/CD4019BNSR/1690847
 [SN74LVC1G3208DCKR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74LVC1G3208DCKR/740519
 [MC10EL05DR2G]: https://www.digikey.dk/en/products/detail/onsemi/MC10EL05DR2G/1477959
+[SN74LS51NSR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74LS51NSR/1590663
