@@ -13,16 +13,18 @@ D Latch - 74HC373 - [SMD search](https://www.digikey.dk/en/products/filter/logic
 XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - 
 3 to 8 Line Decoder - [74HC138](https://www.ti.com/lit/ds/schs147i/schs147i.pdf?ts=1629877987762&ref_url=https%253A%252F%252Fwww.google.com%252F)
 Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf)
-OR - [74HCT32](https://www.ti.com/lit/ds/symlink/sn74hct32.pdf?ts=1630481289619&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [CD4019BNSR]
+OR - [74HCT32](https://www.ti.com/lit/ds/symlink/sn74hct32.pdf?ts=1630481289619&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [SN74LVC1G3208DCKR]
 EEPROM [AT28C64B-15PU](https://www.mouser.dk/datasheet/2/268/doc0270-1108115.pdf)
 EEPROM [AT28C256-15PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf) - SMD [AT28BV256-20JU-T](https://www.digikey.dk/en/products/detail/microchip-technology/AT28BV256-20JU-T/6834173)
-AND - [74HC08](https://www.mouser.com/datasheet/2/308/74HC08.REV1-102589.pdf) - SMD [CD4019BNSR]
+AND - [74HC08](https://www.mouser.com/datasheet/2/308/74HC08.REV1-102589.pdf) - SMD [SN74LVC1G3208DCKR] & [MC10EL05DR2G]
 NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [CD4019BNSR]
 NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf)
-OR - 74HC28 - SMD [CD4019BNSR]
-NAND - 74HC00
+OR - 74HC28 - SMD [SN74LVC1G3208DCKR]
+NAND - 74HC00 - SMD [MC10EL05DR2G]
 Presettable Counter - [74HC191E](https://assets.nexperia.com/documents/data-sheet/74HC191.pdf) - [SMD Search](https://www.digikey.dk/en/products/filter/counters-dividers/731?s=N4IgjCBcoEwCwHYqgMZQGYEMA2BnApgDQgD2UA2iAMxgCcCAbAAwgC6xADgC5QgDKXAE4BLAHYBzEAF9idABy1kINJCx4ipCiBasZIALQBWJSrUFiZSJRhs9%2BuCYw5zmq%2BDAtichreL6f0MpQQgCuGpbWIMRUtno2bnAABABGwlyJKCQholz4gmzEAaDCACa8%2Bh4QnDyQIFEgXACeHPi8mLhoUlJAA) - [SN74HC193DR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC193DR/1570818)
 Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instruments/CD74HCT283M96/1507782)
 SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [IS62C256AL-45ULI-TR](https://www.digikey.dk/en/products/detail/issi-integrated-silicon-solution-inc/IS62C256AL-45ULI-TR/1557491)
 
 [CD4019BNSR]: https://www.digikey.dk/en/products/detail/texas-instruments/CD4019BNSR/1690847
+[SN74LVC1G3208DCKR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74LVC1G3208DCKR/740519
+[MC10EL05DR2G]: https://www.digikey.dk/en/products/detail/onsemi/MC10EL05DR2G/1477959
