@@ -22,7 +22,7 @@ XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&r
 Presettable Counter - [74HC191E](https://assets.nexperia.com/documents/data-sheet/74HC191.pdf) - [SMD Search](https://www.digikey.dk/en/products/filter/counters-dividers/731?s=N4IgjCBcoEwCwHYqgMZQGYEMA2BnApgDQgD2UA2iAMxgCcCAbAAwgC6xADgC5QgDKXAE4BLAHYBzEAF9idABy1kINJCx4ipCiBasZIALQBWJSrUFiZSJRhs9%2BuCYw5zmq%2BDAtichreL6f0MpQQgCuGpbWIMRUtno2bnAABABGwlyJKCQholz4gmzEAaDCACa8%2Bh4QnDyQIFEgXACeHPi8mLhoUlJAA) - SMD [SN74HC191DR]
 Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf) - SMD [74VHC4040FT]
 Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instruments/CD74HCT283M96/1507782)
-SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [IS62C256AL-45ULI-TR](https://www.digikey.dk/en/products/detail/issi-integrated-silicon-solution-inc/IS62C256AL-45ULI-TR/1557491)
+SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [AS6C62256-55SINTR](https://www.digikey.dk/en/products/detail/alliance-memory-inc/AS6C62256-55SINTR/4498610)
 
 [74VHC4040FT]: https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74VHC4040FT/5155784
 [SN74HC191DR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC191DR/562908
