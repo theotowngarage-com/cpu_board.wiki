@@ -12,7 +12,7 @@ D Latch - 74HC373 - [SMD search](https://www.digikey.dk/en/products/filter/logic
 555 Timer - [TLC555CDR (SMD)](https://www.digikey.dk/en/products/detail/texas-instruments/TLC555CDR/276979)
 XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [74HC86D,653](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/74HC86D-653/763100)
 3 to 8 Line Decoder - [74HC138](https://www.ti.com/lit/ds/schs147i/schs147i.pdf?ts=1629877987762&ref_url=https%253A%252F%252Fwww.google.com%252F)
-Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf) - SMD [74VHC4040FT](https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74VHC4040FT/5155784)
+Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf) - SMD [SN74HC191DR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC191DR/562908)
 OR - [74HCT32](https://www.ti.com/lit/ds/symlink/sn74hct32.pdf?ts=1630481289619&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [SN74LVC1G3208DCKR]
 EEPROM [AT28C64B-15PU](https://www.mouser.dk/datasheet/2/268/doc0270-1108115.pdf)
 EEPROM [AT28C256-15PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf) - SMD [AT28BV256-20JU-T](https://www.digikey.dk/en/products/detail/microchip-technology/AT28BV256-20JU-T/6834173)
