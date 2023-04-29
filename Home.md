@@ -19,6 +19,7 @@ NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) 
 NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf) - SMD [SN74LS51NSR]
 NAND - 74HC00 - SMD [SN74LS51NSR]
 XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [74HC86D,653](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/74HC86D-653/763100)
+XNOR - SMD [HEF4077BT](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/HEF4077BT-653/1156430)
 Presettable Counter - [74HC191E](https://assets.nexperia.com/documents/data-sheet/74HC191.pdf) - [SMD Search](https://www.digikey.dk/en/products/filter/counters-dividers/731?s=N4IgjCBcoEwCwHYqgMZQGYEMA2BnApgDQgD2UA2iAMxgCcCAbAAwgC6xADgC5QgDKXAE4BLAHYBzEAF9idABy1kINJCx4ipCiBasZIALQBWJSrUFiZSJRhs9%2BuCYw5zmq%2BDAtichreL6f0MpQQgCuGpbWIMRUtno2bnAABABGwlyJKCQholz4gmzEAaDCACa8%2Bh4QnDyQIFEgXACeHPi8mLhoUlJAA) - SMD [SN74HC191DR]
 Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4040.pdf) - SMD [74VHC4040FT]
 Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instruments/CD74HCT283M96/1507782)
