@@ -15,7 +15,7 @@ EEPROM [AT28C64B-15PU](https://www.mouser.dk/datasheet/2/268/doc0270-1108115.pdf
 EEPROM [AT28C256-15PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf) - SMD [AT28BV256-20JU-T](https://www.digikey.dk/en/products/detail/microchip-technology/AT28BV256-20JU-T/6834173)
 AND - [74HC08](https://www.mouser.com/datasheet/2/308/74HC08.REV1-102589.pdf) - SMD [SN74LVC1G3208DCKR] and [74HC08D,653]
 OR - [74HCT32](https://www.ti.com/lit/ds/symlink/sn74hct32.pdf?ts=1630481289619&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [SN74LVC1G3208DCKR] & [SN74HCT32DR]
-NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [SN74LS51NSR]
+NOR - [74HC02](https://assets.nexperia.com/documents/data-sheet/74HC_HCT02.pdf) - SMD [SN74HC02DR] or [SN74LS51NSR]
 NOT - [74HCT04](https://www.ti.com/lit/ds/symlink/sn74hct04.pdf) - SMD [SN74LS51NSR]
 NAND - 74HC00 - SMD [SN74LS51NSR]
 XOR - [74HC86](https://www.ti.com/lit/ds/symlink/sn54hc86.pdf?ts=1629882475986&ref_url=https%253A%252F%252Fwww.google.com%252F) - SMD [74HC86D,653](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/74HC86D-653/763100)
@@ -25,6 +25,8 @@ Counter - [74HC4040NE4](https://assets.nexperia.com/documents/data-sheet/74HC_HC
 Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instruments/CD74HCT283M96/1507782)
 SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [AS6C62256-55SINTR](https://www.digikey.dk/en/products/detail/alliance-memory-inc/AS6C62256-55SINTR/4498610)
 
+
+[SN74HC02DR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC02DR/276831
 [74VHC4040FT]: https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74VHC4040FT/5155784
 [SN74HC191DR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC191DR/562908
 [SN74HCT32DR]: https://www.digikey.dk/da/products/detail/texas-instruments/SN74HCT32DR/562939
