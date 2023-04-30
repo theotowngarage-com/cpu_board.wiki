@@ -5,7 +5,7 @@ Here is a link to the high level drawio for the [multi-purpose register module](
 
 | IC's used |
 | --------- |
-LEDs - [Red](https://www.digikey.dk/en/products/detail/creeled-inc/JE2835AHR-N-0001A0000-N0000001/16671675) [Green](https://www.digikey.dk/en/products/detail/lumileds/L135-G525003500000/5877576) [Blue](https://www.digikey.dk/en/products/detail/creeled-inc/JE2835ARY-N-0002A0000-N0000001/16671678) [White](https://www.digikey.dk/en/products/detail/osram-opto-ams-osram/GW-QTLTS2-QM-H2H8-XX55-1-65-R33/14617396) - [Mouser LED search]
+LEDs - [Red](https://www.digikey.dk/en/products/detail/creeled-inc/JE2835AHR-N-0001A0000-N0000001/16671675) [Green](https://www.digikey.dk/en/products/detail/lumileds/L135-G525003500000/5877576) [Blue](https://www.digikey.dk/en/products/detail/creeled-inc/JE2835ARY-N-0002A0000-N0000001/16671678) [White](https://www.digikey.dk/en/products/detail/osram-opto-ams-osram/GW-QTLTS2-QM-H2H8-XX55-1-65-R33/14617396) - [Mouser LED search] - [RED 3216]
 D Flip Flop - [74AHCT273N](https://www.ti.com/lit/ds/symlink/cd74hc273.pdf?HQS=TI-null-null-alldatasheets-df-pf-SEP-wwe) - [74AHCT273D,118](https://www.digikey.dk/en/products/detail/nexperia-usa-inc/74AHCT273D-118/1229688)
 Bus transceiver - [74HC245N](https://assets.nexperia.com/documents/data-sheet/74HC_HCT245.pdf) - [SMD search](https://www.digikey.dk/en/products/filter/logic/buffers-drivers-receivers-transceivers/704?s=N4IgjCBcoCwdIDGUBmBDANgZwKYBoQB7KAbRACYAGcgVgE4B2EAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBcjCYJkkdNnxFSIODRoAOSi3ZdIvASPFSKDAGxRQCpbgLFIZTQ0sgCFsAGYvMd%2BAs6SkorAjBAyjA6fypyLQYvPRBObj4hMUkwui1o%2BVRMe1UnEF1mMwBaGmskfOUHNXIWCTMrBEEAE25ysEj-FMN-DgBPNhxuNCxkZqA) - [74HC245D](https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74HC245D/6109171)
 D Latch - 74HC373 - [SMD search](https://www.digikey.dk/en/products/filter/logic/latches/708?s=N4IgjCBcoCwdIDGUBmBDANgZwKYBoQB7KAbRDgDYAGOEAXQIAcAXKEAZWYCcBLAOwDmIAL4EATDADsUUMkjps%2BIqRABmOJIoQGIFm069BI8ZplJUmXAWKQyAVjuTTBOxQCcYCiAKe3VKl7iVGIAHJKq9EyskBzc-EKi4G4hbmZyClbKtiBU9IkAtHZpForWKmJ5BPleCHLcAK5KNmQVBBF0BRG1UA1NKmC5HVUV3ZC9ZdlFHYk1oDwAJmz5AxBRbN4gzACejDhsaFjIwsJAA) - [SN74AHC573PWR](https://www.digikey.dk/en/products/detail/texas-instruments/SN74AHC573PWR/276748)
@@ -26,6 +26,7 @@ Adder - SMD [74HCT283](https://www.digikey.dk/en/products/detail/texas-instrumen
 SRAM - [AS6C6264](https://www.mouser.dk/datasheet/2/12/Alliance%20Memory_64K_AS6C6264v2.0July2017-1144693.pdf) - SMD 256K [AS6C62256-55SINTR](https://www.digikey.dk/en/products/detail/alliance-memory-inc/AS6C62256-55SINTR/4498610)
 
 [Mouser LED search]: https://www.mouser.dk/c/optoelectronics/led-lighting/led-emitters/standard-leds-smd/?q=led%200603&package%20%2F%20case=0603%20%281608%20Metric%29&vf%20-%20forward%20voltage=2%20V~~3.8%20V&rp=optoelectronics%2Fled-lighting%2Fled-emitters%2Fstandard-leds-smd%7C~Vf%20-%20Forward%20Voltage
+[RED 3216]: https://www.mouser.dk/ProductDetail/Stanley-Electric/FKR1105W-TR?qs=byeeYqUIh0P%2FONMUV0vOqw%3D%3D
 [SN74HC02DR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC02DR/276831
 [74VHC4040FT]: https://www.digikey.dk/en/products/detail/toshiba-semiconductor-and-storage/74VHC4040FT/5155784
 [SN74HC191DR]: https://www.digikey.dk/en/products/detail/texas-instruments/SN74HC191DR/562908
